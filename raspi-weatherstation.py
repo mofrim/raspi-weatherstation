@@ -1,12 +1,12 @@
 # new version of pido-weatherstation data visualization
 
+import datetime as dt
+from datetime import timedelta
+import argparse
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
-import argparse
-import datetime as dt
-from datetime import timedelta
 
 
 def readData(filename='./data.log'):
@@ -49,6 +49,7 @@ def plotData(data, startdate):
 
     plt.show()
 
+
 def main():
     STARTDATE = pd.Timestamp("2022-06-30 00:00:00")
 
@@ -78,6 +79,7 @@ def main():
 
     data = readData()
     plotData(data, startdate)
+
 
 if __name__ == '__main__':
     main()
