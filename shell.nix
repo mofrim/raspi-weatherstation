@@ -10,6 +10,7 @@ let
     ]);
 in
 pkgs.mkShell {
+  name = "weather";
   buildInputs = [
     py-with-my-pkgs
     pkgs.xkcd-font
