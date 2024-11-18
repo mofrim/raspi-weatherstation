@@ -15,6 +15,6 @@ scp frido@pido.local:$REMOTE_WEATHERDIR/data.log .
 
 # Wayland needs QT_QPA_PLATFORM=xcb for matplotlib
 # Default: display weatherdata for last 3 days
-QT_QPA_PLATFORM=wayland python3 ./raspi-weatherstation.py -d $DAYS
+nix-shell --run "QT_QPA_PLATFORM=wayland python3 ./raspi-weatherstation.py -d $DAYS"
 
 cd $OLD_PWD

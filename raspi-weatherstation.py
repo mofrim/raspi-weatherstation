@@ -39,7 +39,7 @@ def plotData(data, startdate):
     axes[0].legend(loc=2)
 
     axes[1].plot(dataslice[:, 0], dataslice[:, 2], label="Druck [hPa]")
-    axes[1].text(dataslice[-1, 0], dataslice[-1, 2]+1,
+    axes[1].text(dataslice[-1, 0], dataslice[-1, 2] - 0.2,
                  s="{}".format(dataslice[-1, 2]),
                  bbox=dict(facecolor='cornflowerblue', alpha=0.5))
 
