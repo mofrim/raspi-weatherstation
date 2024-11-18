@@ -3,12 +3,18 @@
 OLD_PWD=$PWD
 WEATHERDIR=~/Projects/weatherstation
 REMOTE_WEATHERDIR=$WEATHERDIR
+DAYS=3
+
+if [ $# -eq 1 ]
+then
+    DAYS=$1
+fi
 
 cd $WEATHERDIR
-scp frido@pido:$REMOTE_WEATHERDIR/data.log .
+scp frido@pido.local:$REMOTE_WEATHERDIR/data.log .
 
 # Wayland needs QT_QPA_PLATFORM=xcb for matplotlib
 # Default: display weatherdata for last 3 days
-QT_QPA_PLATFORM=xcb python3 ./raspi-weatherstation.py -d 3
+QT_QPA_PLATFORM=wayland python3 ./raspi-weatherstation.py -d $DAYS
 
 cd $OLD_PWD

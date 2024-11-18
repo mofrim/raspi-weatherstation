@@ -1,4 +1,4 @@
-#!/bin/env/bash
+#!/usr/bin/env bash
 
 # fetch_weather_data.sh
 #
@@ -9,6 +9,6 @@ WEATHERDIR=~/Projects/weatherstation
 REMOTE_WEATHERDIR=$WEATHERDIR
 
 cd $WEATHERDIR
-scp frido@pido:$REMOTE_WEATHERDIR/data.log .
+scp frido@pido.local:$REMOTE_WEATHERDIR/data.log .
 
 cd $OLD_PWD

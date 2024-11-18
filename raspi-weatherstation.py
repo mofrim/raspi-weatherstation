@@ -27,6 +27,8 @@ def plotData(data, startdate):
                              tight_layout=True)
 
     # only show the data starting from 'startdate'
+    data[:, 0] = data[:, 0].astype(np.int64)
+    data[:, 0] = pd.to_datetime(data[:, 0])
     dataslice = data[data[:, 0] > startdate]
     axes[0].plot(dataslice[:, 0], dataslice[:, 1],
                  label="Temperatur [C]", color="red")
