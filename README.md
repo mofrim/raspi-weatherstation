@@ -24,6 +24,10 @@ General TODOs:
 
 ### TODOs
 
+  - [ ] **Continue with this:** Implement log rotation after maybe the data file
+    has reached a couple of megabytes or, depending on age of the logfile...
+    maybe around 0:00 every 7 days or so. Hmmm... sound like a cron job might be
+    a good idea here.
 - [ ] move each structure section to seperate functions (classes?!?)
 - [ ] make STARTDATE first data point.
 - [ ] implement error handling

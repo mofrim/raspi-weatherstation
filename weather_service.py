@@ -2,9 +2,9 @@
 # -*- coding: utf-8 -*-
 
 import time
-import deps.board as board
-import deps.busio as busio
-import deps.adafruit_bmp280 as adafruit_bmp280
+import board
+import busio
+import adafruit_bmp280
 from enum import Enum
 from dataclasses import dataclass
 import systemd.daemon
