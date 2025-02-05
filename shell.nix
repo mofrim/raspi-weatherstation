@@ -6,6 +6,7 @@ let
       numpy
       mympl
       pandas
+      flask
       # argparse
     ]);
 in

@@ -11,7 +11,8 @@ then
 fi
 
 cd $WEATHERDIR
-scp frido@pido.local:$REMOTE_WEATHERDIR/data.log .
+# scp frido@pido.local:$REMOTE_WEATHERDIR/data.log .
+rsync -vae ssh frido@pido.local:$REMOTE_WEATHERDIR/data.log .
 
 # Wayland needs QT_QPA_PLATFORM=xcb for matplotlib
 # Default: display weatherdata for last 3 days
