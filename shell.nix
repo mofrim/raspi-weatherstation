@@ -7,7 +7,6 @@ let
       mympl
       pandas
       flask
-      # argparse
     ]);
 in
 pkgs.mkShell {
