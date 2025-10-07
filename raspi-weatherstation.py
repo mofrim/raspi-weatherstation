@@ -41,6 +41,9 @@ def plotData(data, startdate):
                  bbox=dict(facecolor='red', alpha=0.5))
     axes[0].legend(loc=2)
 
+    # FIXME: find i way for some kind of automatic best positioning of the
+    # legend and the final value label
+
     axes[1].plot(dataslice[:, 0], dataslice[:, 2], label="Druck [hPa]")
     axes[1].text(dataslice[-1, 0], dataslice[-1, 2] + 0.01,
                  s="{}".format(dataslice[-1, 2]),
@@ -51,7 +54,7 @@ def plotData(data, startdate):
     axes[2].text(dataslice[-1, 0], dataslice[-1, 3] + 0.1,
                  s=f"{dataslice[-1, 3]}",
                  bbox=dict(facecolor='green', alpha=0.5))
-    axes[2].legend(loc=1)
+    axes[2].legend(loc=2)
 
     # set xy-Axis formats
     myFmt = mdates.DateFormatter('%d.%m. %H:%M')
