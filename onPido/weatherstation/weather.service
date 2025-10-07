@@ -1,0 +1,8 @@
+[Unit]
+# Human readable name of the unit
+Description=Pido Weatherstation
+
+[Service]
+# Command to execute when the service is started
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/home/mofrim/weatherstation/venv/bin/python3 /home/mofrim/weatherstation/weather_service.py

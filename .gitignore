@@ -1,5 +1,7 @@
-/data.log
 /.ipynb_checkpoints/
 __pycache__/
 .envrc
-.direnv/bin/nix-direnv-reload
+.direnv/
+deps/
+data.log
+ansible_for_pido

@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 
 OLD_PWD=$PWD
-WEATHERDIR=~/Projects/weatherstation
-REMOTE_WEATHERDIR=$WEATHERDIR
+WEATHERDIR=/home/frido/c0de/mixedProjisAndStuff/pidoWeatherstation
+REMOTE_WEATHERDIR=/home/mofrim/weatherstation
 DAYS=3
 
 if [ $# -eq 1 ]
@@ -12,7 +12,7 @@ fi
 
 cd $WEATHERDIR
 # scp frido@pido.local:$REMOTE_WEATHERDIR/data.log .
-rsync -vae ssh frido@pido.local:$REMOTE_WEATHERDIR/data.log .
+rsync -vae ssh mofrim@pido.local:$REMOTE_WEATHERDIR/data.log .
 
 # Wayland needs QT_QPA_PLATFORM=xcb for matplotlib
 # Default: display weatherdata for last 3 days
